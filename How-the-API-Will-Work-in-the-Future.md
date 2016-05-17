@@ -6,7 +6,7 @@ Currently the Mineblock 2D API is not finished or even close heck, it has yet to
 
 
 
-public class MineblockMod {
+     public class MineblockMod {
                                             //Mod name, author, (double) version
           public static final MineblockAPI api = new MineblockAPI("Example Mod", "John Doe", 1.0);
            
@@ -15,7 +15,7 @@ public class MineblockMod {
            //Next, we add our other classes that we have created. These are the "modded" classes, the actual code you         write. Example is below.
            api.add(new ExplosionMaker());
      
-}
+     }
 
 
 
@@ -29,7 +29,7 @@ Above was our main class. Below is what our "ExplosionMaker.class" file would lo
 
 
 
-public class ExplosionMaker{
+     public class ExplosionMaker{
 
      MineblockAPI api = MineblockMod.api;
    
@@ -39,7 +39,7 @@ public class ExplosionMaker{
         }
      api.getPlayer().getTerrain().explode(api.getPlayer().getX(), api.getPlayer().getY(), 5);
      }
-}   
+     }   
 
 
 
